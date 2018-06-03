@@ -1,5 +1,7 @@
 ## Informações da organização do DjangoGirls
 
+Estamos utilizando uma pasta compartilhada no Google Drive para organizar e manter a maioria dos documentos de organização do evento, entre em contato com a organização e solicite acesso.
+
 ### Inscrição de monitoras
 
 [Planilha no Google drive com nomes e informações das monitoras](https://docs.google.com/spreadsheets/d/1sXTq6KpJ0-R7tvaBttz1PN6UJ32R8rv0jIwxYA-3qUU/edit#gid=696356462)
