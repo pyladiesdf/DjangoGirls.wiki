@@ -9,3 +9,7 @@ Estamos utilizando uma pasta compartilhada no Google Drive para organizar e mant
 ## Ata de reuniões
 
 * [03 de Junho de 2018](https://docs.google.com/document/d/1v_wHKFDJMGPbJn3MrjBOnwLvmGd8UoFHBTATROO2FoU/edit?usp=sharing)
+
+## Treinamento da monitoria
+
+* Dia 09 de Junho às 14h no Lappis (UnB Gama)
